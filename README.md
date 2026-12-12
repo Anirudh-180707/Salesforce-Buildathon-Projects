@@ -1,115 +1,100 @@
-# Salesforce Buildathon 🚀
+# Salesforce Buildathon Projects
 
-Welcome to the **Salesforce Buildathon** repository!
+A collection of three Slack-based projects developed as part of the **Salesforce Buildathon**. These projects explore how Slack applications, automation, and AI-powered assistance can improve communication, productivity, and collaboration.
 
-This repository showcases three Slack-based projects developed as part of the Salesforce Buildathon. Each project explores different ways to use Slack applications, workflow automation, and AI-assisted capabilities to improve productivity and simplify everyday tasks.
+## 🚀 Projects
 
-## 📌 Projects
+### 1. Compliment Bot
+**Category:** Slack Application | Team Engagement
 
-### 1. Build and Deploy a Custom Slack App
-
-**Category:** Apps & Sites  
-**Challenge Duration:** 45 minutes
-
-Develop a custom Slack application that responds to slash commands and provides functionality directly within a Slack workspace.
-
-**Focus Areas:**
-- Custom Slack application development
-- Slash command integration
-- Slack app configuration
-- Application deployment
-
-📂 Project Folder: `Custom-Slack-App/`
-
-### 2. Manage Intake Requests in Slack
-
-**Category:** AI Assistants  
-**Challenge Duration:** 45 minutes
-
-A Slack-based Student Support Request System that collects requests through structured forms and automatically routes them to the appropriate support channels.
-
-**Support Categories:**
-- Technical Support – `#tech-support`
-- Event Support – `#event-support`
-- Academic Support – `#academic-support`
+A Slack bot designed to spread positivity and encourage appreciation within a community.
 
 **Key Features:**
-- Structured request submission forms
-- Automated request routing
-- Dedicated support channels
-- Notifications containing submitted request details
-- User confirmation messages
-- Tested request workflows
+- Random compliments
+- Personalized compliments
+- Compliment statistics
+- Leaderboards
 
-📂 Project Folder: `Student-Support-Request-System/`
+[View Project](./Compliment-Bot/)
 
-### 3. Set Up a Morning Briefing in Slack
+### 2. Student Support Request System
+**Category:** Slack Workflow Automation | Support Management
 
-**Category:** AI Assistants  
-**Challenge Duration:** 30 minutes
+A Slack-based request management workflow that allows users to submit support requests and automatically routes them to the appropriate support channels.
 
-Create a reusable Slackbot skill that saves a defined set of steps and runs them again whenever requested, helping users access a consistent morning briefing.
+**Key Features:**
+- Technical support requests
+- Event support requests
+- Academic support requests
+- Automated channel-based request routing
+- User submission confirmations
 
-**Focus Areas:**
-- Slackbot skill configuration
-- Reusable instructions and workflows
-- On-demand execution
-- Automated information delivery
+[View Project](./Student_Support_Request_System/)
 
-📂 Project Folder: `Morning-Briefing/`
+### 3. My Chief of Staff
+**Category:** Slack AI Assistant | Productivity
 
----
+A Slack-based personal productivity assistant designed to provide a consolidated briefing and help users organize their daily activities.
 
-## 🛠️ Technologies & Platforms
+**Key Features:**
+- Daily briefings
+- Calendar event summaries
+- Slack activity and updates
+- Task tracking
+- Meeting preparation
+- Priority-based information summaries
 
-- Slack
+[View Project](./My_Chief_of_Staff/)
+
+## 🛠️ Technologies and Platforms
+
+The projects explore a combination of:
+
+- Slack Platform
+- Slack API and Bolt for JavaScript
+- JavaScript and Node.js
 - Slack Workflow Builder
-- Slack Apps
-- Slackbot
-- Slash Commands
-- Workflow Automation
-- AI-assisted capabilities
+- AI-powered assistant and skill workflows
+- Google Calendar integration
 
-*Individual projects may use different tools and features depending on their implementation.*
+*Technology usage varies between projects.*
 
 ## 📁 Repository Structure
 
 ```text
-Salesforce-Buildathon/
+salesforce-buildathon/
 │
-├── README.md
-│
-├── Custom-Slack-App/
+├── Compliment-Bot/
 │   └── README.md
 │
-├── Student-Support-Request-System/
+├── Student_Support_Request_System/
 │   ├── Screenshots/
-│   ├── README.md
-│   └── Supporting-Files/
+│   └── README.md
 │
-└── Morning-Briefing/
-    └── README.md
+├── My_Chief_of_Staff/
+│   └── README.md
+│
+└── README.md
 ```
 
-## 🎯 Buildathon Objectives
+## 🎯 Overall Objective
 
-- Explore the capabilities of the Slack platform.
-- Build and configure custom Slack applications.
-- Automate repetitive tasks using Slack workflows.
-- Improve request collection and communication.
-- Explore reusable AI-assisted workflows.
-- Develop practical solutions to everyday productivity challenges.
+The overall objective of these projects is to explore practical applications of the Slack ecosystem by building solutions that:
 
-## 📸 Project Demonstrations
+- Encourage positive communication and engagement.
+- Simplify support request handling through automation.
+- Improve personal productivity through AI-assisted briefings.
+- Demonstrate the potential of integrating collaboration tools with automation and intelligent assistance.
 
-Each project folder contains its own README with project-specific documentation, implementation details, screenshots, and demonstration resources wherever applicable.
+## 🏁 Conclusion
 
-## 👨‍💻 About This Repository
+Together, these three projects demonstrate different ways of using the Slack ecosystem to solve everyday collaboration and productivity challenges.
 
-This repository brings together three projects developed for the Salesforce Buildathon, demonstrating practical applications of Slack development, automation, and AI-assisted productivity.
+Each project addresses a distinct use case while contributing to the broader goal of making digital communication more efficient, organized, and engaging.
 
 ---
 
-**Event:** Salesforce Buildathon  
+**Repository:** Salesforce Buildathon  
 **Platform:** Slack  
-**Repository:** Salesforce-Buildathon
+**Projects:** 3  
+**Status:** Buildathon Projects
