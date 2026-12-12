@@ -1,152 +1,124 @@
-# Bolt for JavaScript Blank Template
+# 💬 Compliment Bot
 
-This is a blank [Bolt for JavaScript](https://docs.slack.dev/tools/bolt-js/) template app used to start building new Slack apps.
+A Slack bot designed to spread positivity and create a more encouraging workplace or community. Compliment Bot allows users to share appreciation through random and custom compliments, while making positive interactions more engaging with statistics and leaderboards.
 
-## Setup
+## 🌟 Project Overview
 
-Before getting started, make sure you have a development workspace where you have permissions to install apps. If you don't have one setup, go ahead and [create one](https://slack.com/create).
+Compliment Bot brings a little positivity into everyday Slack conversations. It encourages users to appreciate one another, recognize good work, and build a friendly community through simple interactions.
 
-### Developer Program
+This project is part of the **Salesforce Buildathon** and is built using the Slack platform and Bolt for JavaScript.
 
-Join the [Slack Developer Program](https://api.slack.com/developer-program) for exclusive access to sandbox environments for building and testing your apps, tooling, and resources created to help you build and grow.
+## ✨ Key Features
 
-### Claude Code, Codex, Cursor, and Other Coding Agents
+- **Random Compliments:** Share positive messages to brighten someone's day.
+- **Custom Compliments:** Send personalized compliments to appreciate someone.
+- **Statistics:** View compliment-related statistics and activity.
+- **Leaderboards:** Recognize users and encourage participation through rankings.
+- **Slack Integration:** Interact with the bot directly within a Slack workspace.
+- **Positive Engagement:** Encourage appreciation, recognition, and friendly communication.
 
-Install the [Slack MCP and Skills Plugin](https://docs.slack.dev/ai/slack-skills-plugin/) so your coding agent can create, run, and deploy Slack apps, look up Web API methods and scopes, and build Block Kit without guessing.
+## 🛠️ Technology Stack
 
-`.github/workflows/agent-skills.yml` checks daily for a new [release](https://github.com/slackapi/slack-skills-plugin/releases) of the agent skills in `skills-lock.json` and opens a pull request when they change. To let it open pull requests in your own repository, turn on **Allow GitHub Actions to create and approve pull requests** in **Settings > Actions > General**.
+| Technology | Purpose |
+|---|---|
+| JavaScript | Application logic |
+| Node.js | Runtime environment |
+| Slack API | Slack platform integration |
+| Slack Bolt for JavaScript | Slack app development framework |
+| npm | Dependency management |
 
-#### Claude Code
+## 📁 Project Structure
 
-Run this in a Claude Code session:
-
-```
-/plugin marketplace add slackapi/slack-skills-plugin
-/plugin install slack@slack
-```
-
-**Enable auto-updates**: `/plugin` > Marketplaces > `slack` > Enable auto-update.
-
-#### Codex
-
-Run this in your terminal:
-
-```sh
-codex plugin marketplace add slackapi/slack-skills-plugin
-codex plugin add slack@slack
-```
-
-#### Cursor
-
-Run this in a Cursor Agent chat:
-
-```
-/add-plugin slack
-```
-
-#### Other agents
-
-Install the skills with `npx skills`, using your [agent's identifier](https://github.com/vercel-labs/skills#supported-agents):
-
-```sh
-npx skills add slackapi/slack-skills-plugin -y -a <agent>
-
-# For example, OpenCode
-npx skills add slackapi/slack-skills-plugin -y -a opencode
+```text
+Compliment-Bot/
+├── .agents/
+│   └── skills/
+├── .claude/
+│   └── skills/
+├── assets/
+├── .gitattributes
+├── .gitignore
+├── AGENTS.md
+├── CLAUDE.md
+├── LICENSE
+├── README.md
+├── app.js
+├── biome.json
+├── manifest.json
+├── package-lock.json
+├── package.json
+└── skills-lock.json
 ```
 
-## Installation
+## 🚀 Getting Started
 
-<details><summary><strong>Using Slack CLI</strong></summary>
+### Prerequisites
 
-Install the latest version of the Slack CLI for your operating system:
+Make sure the following are installed:
 
-- [Slack CLI for macOS & Linux](https://docs.slack.dev/tools/slack-cli/guides/installing-the-slack-cli-for-mac-and-linux/)
-- [Slack CLI for Windows](https://docs.slack.dev/tools/slack-cli/guides/installing-the-slack-cli-for-windows/)
+- Node.js
+- npm
+- A Slack workspace
+- A Slack app configured for the required permissions
 
-You'll also need to log in if this is your first time using the Slack CLI.
+### Installation
 
-```sh
-slack login
-```
+1. Clone the repository:
 
-#### Initializing the project
+   ```bash
+   git clone https://github.com/Anirudh-180707/Compliment-Bot.git
+   ```
 
-```sh
-slack create my-bolt-js-app --template slack-samples/bolt-js-blank-template
-cd my-bolt-js-app
-```
+2. Navigate to the project directory:
 
-After cloning, you're all set to start developing!
+   ```bash
+   cd Compliment-Bot
+   ```
 
-</details>
+3. Install the dependencies:
 
-<details><summary><strong>Using Terminal</strong></summary>
+   ```bash
+   npm install
+   ```
 
-#### Create Your Slack App
+4. Configure the Slack application credentials and required environment variables according to the project configuration.
 
-1. Open [https://api.slack.com/apps/new](https://api.slack.com/apps/new) and choose "From an app manifest"
-2. Choose the workspace you want to install the application to
-3. Copy the contents of [manifest.json](./manifest.json) into the text box that says `*Paste your manifest code here*` (within the JSON tab) and click _Next_
-4. Review the configuration and click _Create_
-5. Click _Install to Workspace_ and _Allow_ on the screen that follows. You'll then be redirected to the App Configuration dashboard.
+5. Start the application using the appropriate script defined in `package.json`.
 
-#### Environment Variables
+## 💡 How It Works
 
-Before you can run the app, you'll need to store some environment variables.
+1. The user interacts with Compliment Bot in Slack.
+2. The bot processes the requested interaction.
+3. It provides a random or personalized compliment.
+4. Compliment activity contributes to the available statistics and leaderboard features.
+5. Users can continue interacting with the bot to encourage positive engagement.
 
-1. Rename `.env.sample` to `.env`
-2. Open your apps configuration page from [this list](https://api.slack.com/apps), click _OAuth & Permissions_ in the left hand menu, then copy the _Bot User OAuth Token_ into your `.env` file under `SLACK_BOT_TOKEN`
-3. Click _Basic Information_ from the left hand menu and follow the steps in the _App-Level Tokens_ section to create an app-level token with the `connections:write` scope. Copy that token into your `.env` as `SLACK_APP_TOKEN`.
+## 🎯 Project Objectives
 
-#### Initializing the project
+- Promote appreciation and positivity in digital communities.
+- Make recognition easier through Slack.
+- Encourage users to acknowledge one another.
+- Make positive interactions engaging through statistics and leaderboards.
+- Explore Slack app development using JavaScript and Bolt.
 
-```sh
-git clone https://github.com/slack-samples/bolt-js-blank-template.git my-bolt-js-app
-cd my-bolt-js-app
-```
+## 🔮 Future Improvements
 
-#### Install dependencies
+- Add more compliment categories.
+- Introduce additional customization options.
+- Improve leaderboard and statistics visualizations.
+- Add scheduled appreciation messages.
+- Expand personalization options.
 
-```sh
-npm install
-```
+## 🏁 Conclusion
 
-</details>
+Compliment Bot demonstrates how Slack applications can be used to encourage positive communication and strengthen community engagement. By combining compliments, personalized messages, statistics, and leaderboards, the project makes appreciation a more interactive part of everyday conversations.
 
-## Development
+---
 
-### Starting the app
+**Project:** Compliment Bot  
+**Repository:** [Compliment-Bot](https://github.com/Anirudh-180707/Compliment-Bot)  
+**Category:** Slack Application / Productivity and Engagement  
+**Platform:** Slack  
+**Status:** Developed as part of Salesforce Buildathon
 
-#### Slack CLI
-
-```sh
-slack run
-```
-
-#### Terminal
-
-```sh
-npm start
-```
-
-### Linting
-
-```zsh
-# Run lint for code formatting and linting
-npm run lint
-```
-
-### Testing
-
-```zsh
-# Run test for unit tests
-npm test
-```
-
-## Resources
-
-To learn more about developing Slack apps, visit the following pages:
-
-- [API docs](https://docs.slack.dev)
-- [Bolt for JavaScript docs](https://docs.slack.dev/tools/bolt-js/)
+⭐ *Spread positivity, one compliment at a time!* 
