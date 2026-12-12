@@ -1,0 +1,1997 @@
+{
+    "workflow": {
+        "id": "Wf0CRY5J4HR8",
+        "title": "Student Support Request System",
+        "description": "Student support requests routed automatically to the respective support teams.",
+        "icon": "",
+        "input_parameters": {
+            "Ft0CRS4G707M__interactivity": {
+                "type": "slack#/types/interactivity",
+                "name": "Ft0CRS4G707M__interactivity",
+                "description": "Interactivity context",
+                "title": "Interactivity context",
+                "is_hidden": true
+            },
+            "Ft0CRS4G707M__user_id": {
+                "type": "slack#/types/user_id",
+                "name": "Ft0CRS4G707M__user_id",
+                "description": "Person who used this workflow",
+                "title": "Person who used this workflow"
+            }
+        },
+        "steps": [
+            {
+                "id": "1878841a-6961-4f57-b240-f41e11eabf6c",
+                "function_id": "Fn010N",
+                "inputs": {
+                    "title": {
+                        "hidden": false,
+                        "locked": false,
+                        "value": "Student Support Request"
+                    },
+                    "fields": {
+                        "hidden": false,
+                        "locked": false,
+                        "value": {
+                            "elements": [
+                                {
+                                    "enum": [
+                                        [
+                                            {
+                                                "type": "rich_text",
+                                                "elements": [
+                                                    {
+                                                        "type": "rich_text_section",
+                                                        "elements": [
+                                                            {
+                                                                "name": "computer",
+                                                                "type": "emoji",
+                                                                "unicode": "1f4bb"
+                                                            },
+                                                            {
+                                                                "text": " Technical Support",
+                                                                "type": "text"
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            }
+                                        ],
+                                        [
+                                            {
+                                                "type": "rich_text",
+                                                "elements": [
+                                                    {
+                                                        "type": "rich_text_section",
+                                                        "elements": [
+                                                            {
+                                                                "name": "tada",
+                                                                "type": "emoji",
+                                                                "unicode": "1f389"
+                                                            },
+                                                            {
+                                                                "text": " Event Support",
+                                                                "type": "text"
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            }
+                                        ],
+                                        [
+                                            {
+                                                "type": "rich_text",
+                                                "elements": [
+                                                    {
+                                                        "type": "rich_text_section",
+                                                        "elements": [
+                                                            {
+                                                                "name": "books",
+                                                                "type": "emoji",
+                                                                "unicode": "1f4da"
+                                                            },
+                                                            {
+                                                                "text": " Academic Support",
+                                                                "type": "text"
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    ],
+                                    "name": "a38f7484-cee4-4e84-ab9d-d6431336a103",
+                                    "type": "slack#/types/limited_rich_text",
+                                    "title": "What type of assistance do you need?",
+                                    "choices": [
+                                        {
+                                            "id": "f95e57fd-99b3-4935-acc8-f3e397c66adc",
+                                            "title": ":computer: Technical Support",
+                                            "value": [
+                                                {
+                                                    "type": "rich_text",
+                                                    "elements": [
+                                                        {
+                                                            "type": "rich_text_section",
+                                                            "elements": [
+                                                                {
+                                                                    "name": "computer",
+                                                                    "type": "emoji",
+                                                                    "unicode": "1f4bb"
+                                                                },
+                                                                {
+                                                                    "text": " Technical Support",
+                                                                    "type": "text"
+                                                                }
+                                                            ]
+                                                        }
+                                                    ]
+                                                }
+                                            ],
+                                            "description": ":computer: Technical Support"
+                                        },
+                                        {
+                                            "id": "6d945488-b23b-49e5-ad19-efa18a12c322",
+                                            "title": ":tada: Event Support",
+                                            "value": [
+                                                {
+                                                    "type": "rich_text",
+                                                    "elements": [
+                                                        {
+                                                            "type": "rich_text_section",
+                                                            "elements": [
+                                                                {
+                                                                    "name": "tada",
+                                                                    "type": "emoji",
+                                                                    "unicode": "1f389"
+                                                                },
+                                                                {
+                                                                    "text": " Event Support",
+                                                                    "type": "text"
+                                                                }
+                                                            ]
+                                                        }
+                                                    ]
+                                                }
+                                            ],
+                                            "description": ":tada: Event Support"
+                                        },
+                                        {
+                                            "id": "62c3acaf-c63c-43d6-9498-72f2b9745be1",
+                                            "title": ":books: Academic Support",
+                                            "value": [
+                                                {
+                                                    "type": "rich_text",
+                                                    "elements": [
+                                                        {
+                                                            "type": "rich_text_section",
+                                                            "elements": [
+                                                                {
+                                                                    "name": "books",
+                                                                    "type": "emoji",
+                                                                    "unicode": "1f4da"
+                                                                },
+                                                                {
+                                                                    "text": " Academic Support",
+                                                                    "type": "text"
+                                                                }
+                                                            ]
+                                                        }
+                                                    ]
+                                                }
+                                            ],
+                                            "description": ":books: Academic Support"
+                                        }
+                                    ],
+                                    "default": "",
+                                    "description": "",
+                                    "is_required": true
+                                }
+                            ],
+                            "required": [
+                                "a38f7484-cee4-4e84-ab9d-d6431336a103"
+                            ]
+                        }
+                    },
+                    "interactivity": {
+                        "hidden": false,
+                        "locked": false,
+                        "value": "{{inputs.Ft0CRS4G707M__interactivity}}"
+                    }
+                }
+            },
+            {
+                "id": "8f411510-76d0-4732-8e35-61796b291fb8",
+                "function_id": "Fn0201",
+                "inputs": {},
+                "type": "switch",
+                "steps": [
+                    {
+                        "id": "17ca8da3-4c19-4333-a738-5a78c34f5803",
+                        "function_id": "Fn0202",
+                        "inputs": {},
+                        "type": "case",
+                        "expression": {
+                            "version": 1,
+                            "root": {
+                                "statement": {
+                                    "target": "{{steps.1878841a-6961-4f57-b240-f41e11eabf6c.f95e57fd-99b3-4935-acc8-f3e397c66adc}}"
+                                }
+                            }
+                        },
+                        "display_config": {
+                            "color": "gray"
+                        },
+                        "name": "Technical Support",
+                        "steps": [
+                            {
+                                "id": "8325aa96-7955-48c0-8626-c72eb30a365b",
+                                "function_id": "Fn0102",
+                                "inputs": {
+                                    "message": {
+                                        "hidden": false,
+                                        "locked": false,
+                                        "value": [
+                                            {
+                                                "type": "rich_text",
+                                                "elements": [
+                                                    {
+                                                        "type": "rich_text_section",
+                                                        "elements": [
+                                                            {
+                                                                "text": "🖥️ ",
+                                                                "type": "text"
+                                                            },
+                                                            {
+                                                                "text": "Technical Support Request",
+                                                                "type": "text",
+                                                                "style": {
+                                                                    "italic": true
+                                                                }
+                                                            },
+                                                            {
+                                                                "text": "\n\nYou have selected Technical Support.\n\nClick the button below to submit your technical issue details. Our support team will review your request.",
+                                                                "type": "text"
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    },
+                                    "channel_id": {
+                                        "hidden": false,
+                                        "locked": false,
+                                        "value": "C0CSSMP5WPJ"
+                                    },
+                                    "interactive_blocks": {
+                                        "hidden": false,
+                                        "locked": false,
+                                        "value": [
+                                            {
+                                                "type": "actions",
+                                                "elements": [
+                                                    {
+                                                        "text": {
+                                                            "text": "Continue",
+                                                            "type": "plain_text",
+                                                            "emoji": true
+                                                        },
+                                                        "type": "button",
+                                                        "style": "primary",
+                                                        "value": "button",
+                                                        "action_id": "66b81ae5-8af2-42f2-86c5-e0a9adb16623"
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                }
+                            },
+                            {
+                                "id": "f01d09ca-dec7-4c0f-85f5-dfc17ed0fcaf",
+                                "function_id": "Fn010N",
+                                "inputs": {
+                                    "title": {
+                                        "hidden": false,
+                                        "locked": false,
+                                        "value": "Tech  Support Details"
+                                    },
+                                    "fields": {
+                                        "hidden": false,
+                                        "locked": false,
+                                        "value": {
+                                            "elements": [
+                                                {
+                                                    "long": true,
+                                                    "name": "ee901961-7402-4c75-b87b-985ad00ac4ce",
+                                                    "type": "string",
+                                                    "title": "Describe your technical issue",
+                                                    "description": "",
+                                                    "is_required": true
+                                                },
+                                                {
+                                                    "enum": [
+                                                        [
+                                                            {
+                                                                "type": "rich_text",
+                                                                "elements": [
+                                                                    {
+                                                                        "type": "rich_text_section",
+                                                                        "elements": [
+                                                                            {
+                                                                                "name": "red_circle",
+                                                                                "type": "emoji",
+                                                                                "unicode": "1f534"
+                                                                            },
+                                                                            {
+                                                                                "text": " High",
+                                                                                "type": "text"
+                                                                            }
+                                                                        ]
+                                                                    }
+                                                                ]
+                                                            }
+                                                        ],
+                                                        [
+                                                            {
+                                                                "type": "rich_text",
+                                                                "elements": [
+                                                                    {
+                                                                        "type": "rich_text_section",
+                                                                        "elements": [
+                                                                            {
+                                                                                "name": "large_yellow_circle",
+                                                                                "type": "emoji",
+                                                                                "unicode": "1f7e1"
+                                                                            },
+                                                                            {
+                                                                                "text": " Medium",
+                                                                                "type": "text"
+                                                                            }
+                                                                        ]
+                                                                    }
+                                                                ]
+                                                            }
+                                                        ],
+                                                        [
+                                                            {
+                                                                "type": "rich_text",
+                                                                "elements": [
+                                                                    {
+                                                                        "type": "rich_text_section",
+                                                                        "elements": [
+                                                                            {
+                                                                                "name": "large_green_circle",
+                                                                                "type": "emoji",
+                                                                                "unicode": "1f7e2"
+                                                                            },
+                                                                            {
+                                                                                "text": " Low",
+                                                                                "type": "text"
+                                                                            }
+                                                                        ]
+                                                                    }
+                                                                ]
+                                                            }
+                                                        ]
+                                                    ],
+                                                    "name": "62c978ae-6cb3-4eaa-aa3d-2aa59f48c3e8",
+                                                    "type": "slack#/types/limited_rich_text",
+                                                    "title": "How urgent is this issue?",
+                                                    "choices": [
+                                                        {
+                                                            "id": "320d7e7d-12d3-4349-abe3-6f13c244af5d",
+                                                            "title": ":red_circle: High",
+                                                            "value": [
+                                                                {
+                                                                    "type": "rich_text",
+                                                                    "elements": [
+                                                                        {
+                                                                            "type": "rich_text_section",
+                                                                            "elements": [
+                                                                                {
+                                                                                    "name": "red_circle",
+                                                                                    "type": "emoji",
+                                                                                    "unicode": "1f534"
+                                                                                },
+                                                                                {
+                                                                                    "text": " High",
+                                                                                    "type": "text"
+                                                                                }
+                                                                            ]
+                                                                        }
+                                                                    ]
+                                                                }
+                                                            ],
+                                                            "description": ":red_circle: High"
+                                                        },
+                                                        {
+                                                            "id": "33ed9a66-6319-492f-8232-a0de428b4110",
+                                                            "title": ":large_yellow_circle: Medium",
+                                                            "value": [
+                                                                {
+                                                                    "type": "rich_text",
+                                                                    "elements": [
+                                                                        {
+                                                                            "type": "rich_text_section",
+                                                                            "elements": [
+                                                                                {
+                                                                                    "name": "large_yellow_circle",
+                                                                                    "type": "emoji",
+                                                                                    "unicode": "1f7e1"
+                                                                                },
+                                                                                {
+                                                                                    "text": " Medium",
+                                                                                    "type": "text"
+                                                                                }
+                                                                            ]
+                                                                        }
+                                                                    ]
+                                                                }
+                                                            ],
+                                                            "description": ":large_yellow_circle: Medium"
+                                                        },
+                                                        {
+                                                            "id": "3a27ce89-0ddb-4130-829a-048004c24e22",
+                                                            "title": ":large_green_circle: Low",
+                                                            "value": [
+                                                                {
+                                                                    "type": "rich_text",
+                                                                    "elements": [
+                                                                        {
+                                                                            "type": "rich_text_section",
+                                                                            "elements": [
+                                                                                {
+                                                                                    "name": "large_green_circle",
+                                                                                    "type": "emoji",
+                                                                                    "unicode": "1f7e2"
+                                                                                },
+                                                                                {
+                                                                                    "text": " Low",
+                                                                                    "type": "text"
+                                                                                }
+                                                                            ]
+                                                                        }
+                                                                    ]
+                                                                }
+                                                            ],
+                                                            "description": ":large_green_circle: Low"
+                                                        }
+                                                    ],
+                                                    "default": "",
+                                                    "description": "",
+                                                    "is_required": true
+                                                },
+                                                {
+                                                    "name": "e6ecdb4d-d8d5-4135-a465-cb56837c63e5",
+                                                    "type": "string",
+                                                    "title": "Which system or application is affected?",
+                                                    "description": "",
+                                                    "is_required": true
+                                                },
+                                                {
+                                                    "long": true,
+                                                    "name": "370177ee-3b26-4fe0-a8c5-8e917de5a773",
+                                                    "type": "string",
+                                                    "title": "Have you tried any troubleshooting steps?",
+                                                    "description": "",
+                                                    "is_required": false
+                                                }
+                                            ],
+                                            "required": [
+                                                "ee901961-7402-4c75-b87b-985ad00ac4ce",
+                                                "62c978ae-6cb3-4eaa-aa3d-2aa59f48c3e8",
+                                                "e6ecdb4d-d8d5-4135-a465-cb56837c63e5"
+                                            ]
+                                        }
+                                    },
+                                    "interactivity": {
+                                        "hidden": false,
+                                        "locked": false,
+                                        "value": "{{steps.8325aa96-7955-48c0-8626-c72eb30a365b.interactivity}}"
+                                    }
+                                }
+                            },
+                            {
+                                "id": "29d4e560-55be-4c6c-b783-459910338657",
+                                "function_id": "Fn0102",
+                                "inputs": {
+                                    "message": {
+                                        "hidden": false,
+                                        "locked": false,
+                                        "value": [
+                                            {
+                                                "type": "rich_text",
+                                                "elements": [
+                                                    {
+                                                        "type": "rich_text_section",
+                                                        "elements": [
+                                                            {
+                                                                "text": "✅ ",
+                                                                "type": "text"
+                                                            },
+                                                            {
+                                                                "text": "New Technical Support Request Received!",
+                                                                "type": "text",
+                                                                "style": {
+                                                                    "bold": true
+                                                                }
+                                                            },
+                                                            {
+                                                                "text": "\n\nA student has submitted a technical support request.\n\n",
+                                                                "type": "text"
+                                                            },
+                                                            {
+                                                                "text": "Request Details",
+                                                                "type": "text",
+                                                                "style": {
+                                                                    "bold": true
+                                                                }
+                                                            },
+                                                            {
+                                                                "text": "\n\n",
+                                                                "type": "text"
+                                                            },
+                                                            {
+                                                                "text": "1. Technical Issue:",
+                                                                "type": "text",
+                                                                "style": {
+                                                                    "bold": true
+                                                                }
+                                                            },
+                                                            {
+                                                                "text": " ",
+                                                                "type": "text"
+                                                            },
+                                                            {
+                                                                "id": "{{steps.f01d09ca-dec7-4c0f-85f5-dfc17ed0fcaf.fields.ee901961-7402-4c75-b87b-985ad00ac4ce}}",
+                                                                "type": "workflowtoken",
+                                                                "data_type": "string"
+                                                            },
+                                                            {
+                                                                "text": "\n\n",
+                                                                "type": "text"
+                                                            },
+                                                            {
+                                                                "text": "2. Urgency:",
+                                                                "type": "text",
+                                                                "style": {
+                                                                    "bold": true
+                                                                }
+                                                            },
+                                                            {
+                                                                "id": "{{steps.f01d09ca-dec7-4c0f-85f5-dfc17ed0fcaf.fields.62c978ae-6cb3-4eaa-aa3d-2aa59f48c3e8}}",
+                                                                "type": "workflowtoken",
+                                                                "data_type": "slack#/types/limited_rich_text"
+                                                            },
+                                                            {
+                                                                "text": "\n\n",
+                                                                "type": "text"
+                                                            },
+                                                            {
+                                                                "text": "3. Affected System/Application:",
+                                                                "type": "text",
+                                                                "style": {
+                                                                    "bold": true
+                                                                }
+                                                            },
+                                                            {
+                                                                "text": " ",
+                                                                "type": "text"
+                                                            },
+                                                            {
+                                                                "id": "{{steps.f01d09ca-dec7-4c0f-85f5-dfc17ed0fcaf.fields.e6ecdb4d-d8d5-4135-a465-cb56837c63e5}}",
+                                                                "type": "workflowtoken",
+                                                                "data_type": "string"
+                                                            },
+                                                            {
+                                                                "text": "\n\n",
+                                                                "type": "text"
+                                                            },
+                                                            {
+                                                                "text": "4. Troubleshooting Steps Tried:",
+                                                                "type": "text",
+                                                                "style": {
+                                                                    "bold": true
+                                                                }
+                                                            },
+                                                            {
+                                                                "text": " ",
+                                                                "type": "text"
+                                                            },
+                                                            {
+                                                                "id": "{{steps.f01d09ca-dec7-4c0f-85f5-dfc17ed0fcaf.fields.370177ee-3b26-4fe0-a8c5-8e917de5a773}}",
+                                                                "type": "workflowtoken",
+                                                                "data_type": "string"
+                                                            },
+                                                            {
+                                                                "text": "\n\nPlease review the submitted details and contact the student to resolve the issue.\n\nThank you,\nTechnical Support Team",
+                                                                "type": "text"
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    },
+                                    "channel_id": {
+                                        "hidden": false,
+                                        "locked": false,
+                                        "value": "C0CSSMP5WPJ"
+                                    }
+                                }
+                            },
+                            {
+                                "id": "a55a3acb-9fb2-4fe2-aeec-47c3d73e9164",
+                                "function_id": "Fn010M",
+                                "inputs": {
+                                    "message": {
+                                        "hidden": false,
+                                        "locked": false,
+                                        "value": [
+                                            {
+                                                "type": "rich_text",
+                                                "elements": [
+                                                    {
+                                                        "type": "rich_text_section",
+                                                        "elements": [
+                                                            {
+                                                                "text": "✅ Your Technical Support Request has been submitted successfully!\n\nOur technical support team has received your request and will review it shortly.\n\nThank you for using the Student Support Request System!",
+                                                                "type": "text"
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    },
+                                    "user_id": {
+                                        "hidden": false,
+                                        "locked": false,
+                                        "value": "{{inputs.Ft0CRS4G707M__user_id}}"
+                                    }
+                                }
+                            }
+                        ]
+                    },
+                    {
+                        "id": "0a91e5c7-66b5-4fff-9577-43d62937afa1",
+                        "function_id": "Fn0202",
+                        "inputs": {},
+                        "type": "case",
+                        "expression": {
+                            "version": 1,
+                            "root": {
+                                "statement": {
+                                    "target": "{{steps.1878841a-6961-4f57-b240-f41e11eabf6c.6d945488-b23b-49e5-ad19-efa18a12c322}}"
+                                }
+                            }
+                        },
+                        "display_config": {
+                            "color": "sunflower"
+                        },
+                        "name": ":tada: Event Support",
+                        "steps": [
+                            {
+                                "id": "a077dc4d-8d08-4382-ae54-11041ec143a5",
+                                "function_id": "Fn0102",
+                                "inputs": {
+                                    "message": {
+                                        "hidden": false,
+                                        "locked": false,
+                                        "value": [
+                                            {
+                                                "type": "rich_text",
+                                                "elements": [
+                                                    {
+                                                        "type": "rich_text_section",
+                                                        "elements": [
+                                                            {
+                                                                "text": "🎉 ",
+                                                                "type": "text"
+                                                            },
+                                                            {
+                                                                "text": "Event Support Request",
+                                                                "type": "text",
+                                                                "style": {
+                                                                    "italic": true
+                                                                }
+                                                            },
+                                                            {
+                                                                "text": "\n\nYou have selected Event Support.\n\nPlease click the button below to submit your event-related requirements. Our event support team will review your request and assist you.\n\nThank you!",
+                                                                "type": "text"
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    },
+                                    "channel_id": {
+                                        "hidden": false,
+                                        "locked": false,
+                                        "value": "C0CRGUXTX0X"
+                                    },
+                                    "interactive_blocks": {
+                                        "hidden": false,
+                                        "locked": false,
+                                        "value": [
+                                            {
+                                                "type": "actions",
+                                                "elements": [
+                                                    {
+                                                        "text": {
+                                                            "text": "Continue",
+                                                            "type": "plain_text",
+                                                            "emoji": true
+                                                        },
+                                                        "type": "button",
+                                                        "style": "primary",
+                                                        "value": "button",
+                                                        "action_id": "a64aad96-ad4d-4644-8534-288db1e17403"
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    },
+                                    "interactivity_configuration": {
+                                        "hidden": false,
+                                        "locked": false,
+                                        "value": {
+                                            "actions": {
+                                                "a64aad96-ad4d-4644-8534-288db1e17403": {
+                                                    "is_button_multi_click": true,
+                                                    "is_mutually_exclusive": false
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            },
+                            {
+                                "id": "5dca8590-89b7-4293-80de-d009251e4d64",
+                                "function_id": "Fn010N",
+                                "inputs": {
+                                    "title": {
+                                        "hidden": false,
+                                        "locked": false,
+                                        "value": "Event Support Details"
+                                    },
+                                    "fields": {
+                                        "hidden": false,
+                                        "locked": false,
+                                        "value": {
+                                            "elements": [
+                                                {
+                                                    "name": "c10178c8-bd21-490c-9c8c-aecf5e1f4d3e",
+                                                    "type": "string",
+                                                    "title": "\tWhat is the name of the event?",
+                                                    "description": "",
+                                                    "is_required": true
+                                                },
+                                                {
+                                                    "name": "2dcb729b-218f-4bb4-8c60-17a9f1710d17",
+                                                    "type": "array",
+                                                    "items": {
+                                                        "enum": [
+                                                            "Venue arrangement",
+                                                            "Technical equipment",
+                                                            "Audio/Visual support",
+                                                            "Registration assistance",
+                                                            "Logistics and coordination",
+                                                            "Other"
+                                                        ],
+                                                        "type": "string",
+                                                        "choices": [
+                                                            {
+                                                                "id": "02101eb5-f7b1-4ade-865c-526a726ba5bd",
+                                                                "title": "Venue arrangement",
+                                                                "value": "Venue arrangement"
+                                                            },
+                                                            {
+                                                                "id": "4feabe40-ef34-45e6-b6ba-aa6bb033f016",
+                                                                "title": "Technical equipment",
+                                                                "value": "Technical equipment"
+                                                            },
+                                                            {
+                                                                "id": "0f321544-e890-4ca7-b396-1283dc2f35fb",
+                                                                "title": "Audio/Visual support",
+                                                                "value": "Audio/Visual support"
+                                                            },
+                                                            {
+                                                                "id": "77859fdf-9e8d-4221-8bb6-c96e2f7c870e",
+                                                                "title": "Registration assistance",
+                                                                "value": "Registration assistance"
+                                                            },
+                                                            {
+                                                                "id": "a7c06d3a-d53a-409c-a8be-34daa6d54ebe",
+                                                                "title": "Logistics and coordination",
+                                                                "value": "Logistics and coordination"
+                                                            },
+                                                            {
+                                                                "id": "2db31f87-a214-4e7f-abf7-d6cdb22b84b0",
+                                                                "title": "Other",
+                                                                "value": "Other"
+                                                            }
+                                                        ]
+                                                    },
+                                                    "title": "What type of support do you need?",
+                                                    "maxItems": 6,
+                                                    "description": "",
+                                                    "is_required": true
+                                                },
+                                                {
+                                                    "name": "0db5f883-e040-45a0-b25e-75a07cbde6b1",
+                                                    "type": "slack#/types/date",
+                                                    "title": "What is the scheduled event date?",
+                                                    "description": "",
+                                                    "is_required": true
+                                                },
+                                                {
+                                                    "name": "15d46c05-efc0-4986-83df-59c19af54bbb",
+                                                    "type": "string",
+                                                    "title": "What is the event venue?",
+                                                    "description": "",
+                                                    "is_required": true
+                                                },
+                                                {
+                                                    "long": true,
+                                                    "name": "b31a1c9d-777d-420a-b033-6e80fc1bf50c",
+                                                    "type": "string",
+                                                    "title": "Describe your event requirements in detail.",
+                                                    "description": "",
+                                                    "is_required": true
+                                                },
+                                                {
+                                                    "name": "363e6422-0458-4059-8a26-3c1a9e4a5963",
+                                                    "type": "string",
+                                                    "title": "What is the expected number of participants?",
+                                                    "description": "Enter the approximate number of attendees",
+                                                    "is_required": false
+                                                }
+                                            ],
+                                            "required": [
+                                                "c10178c8-bd21-490c-9c8c-aecf5e1f4d3e",
+                                                "2dcb729b-218f-4bb4-8c60-17a9f1710d17",
+                                                "0db5f883-e040-45a0-b25e-75a07cbde6b1",
+                                                "15d46c05-efc0-4986-83df-59c19af54bbb",
+                                                "b31a1c9d-777d-420a-b033-6e80fc1bf50c"
+                                            ]
+                                        }
+                                    },
+                                    "interactivity": {
+                                        "hidden": false,
+                                        "locked": false,
+                                        "value": "{{steps.a077dc4d-8d08-4382-ae54-11041ec143a5.interactivity}}"
+                                    }
+                                }
+                            },
+                            {
+                                "id": "fbb61afd-cf33-41a6-8a29-aa02ed74f160",
+                                "function_id": "Fn0102",
+                                "inputs": {
+                                    "message": {
+                                        "hidden": false,
+                                        "locked": false,
+                                        "value": [
+                                            {
+                                                "type": "rich_text",
+                                                "elements": [
+                                                    {
+                                                        "type": "rich_text_section",
+                                                        "elements": [
+                                                            {
+                                                                "text": "🎉 ",
+                                                                "type": "text"
+                                                            },
+                                                            {
+                                                                "text": "New Event Support Request Received!",
+                                                                "type": "text",
+                                                                "style": {
+                                                                    "bold": true
+                                                                }
+                                                            },
+                                                            {
+                                                                "text": "\n\nA student has submitted a new event support request through the Student Support Request workflow.\n\n",
+                                                                "type": "text"
+                                                            },
+                                                            {
+                                                                "text": "Event Support Request Details:",
+                                                                "type": "text",
+                                                                "style": {
+                                                                    "bold": true
+                                                                }
+                                                            },
+                                                            {
+                                                                "text": "\n\n",
+                                                                "type": "text"
+                                                            },
+                                                            {
+                                                                "text": "What is the name of the event?",
+                                                                "type": "text",
+                                                                "style": {
+                                                                    "bold": true
+                                                                }
+                                                            },
+                                                            {
+                                                                "text": "\n",
+                                                                "type": "text"
+                                                            },
+                                                            {
+                                                                "id": "{{steps.5dca8590-89b7-4293-80de-d009251e4d64.fields.c10178c8-bd21-490c-9c8c-aecf5e1f4d3e}}",
+                                                                "type": "workflowtoken",
+                                                                "data_type": "string"
+                                                            },
+                                                            {
+                                                                "text": "\n",
+                                                                "type": "text"
+                                                            },
+                                                            {
+                                                                "text": "What type of support do you need?",
+                                                                "type": "text",
+                                                                "style": {
+                                                                    "bold": true
+                                                                }
+                                                            },
+                                                            {
+                                                                "text": "\n",
+                                                                "type": "text"
+                                                            },
+                                                            {
+                                                                "id": "{{steps.5dca8590-89b7-4293-80de-d009251e4d64.fields.2dcb729b-218f-4bb4-8c60-17a9f1710d17}}",
+                                                                "type": "workflowtoken",
+                                                                "data_type": "array"
+                                                            },
+                                                            {
+                                                                "text": "\n",
+                                                                "type": "text"
+                                                            },
+                                                            {
+                                                                "text": "What is the scheduled event date?",
+                                                                "type": "text",
+                                                                "style": {
+                                                                    "bold": true
+                                                                }
+                                                            },
+                                                            {
+                                                                "text": "\n",
+                                                                "type": "text"
+                                                            },
+                                                            {
+                                                                "id": "{{steps.5dca8590-89b7-4293-80de-d009251e4d64.fields.0db5f883-e040-45a0-b25e-75a07cbde6b1}}",
+                                                                "type": "workflowtoken",
+                                                                "data_type": "slack#/types/date"
+                                                            },
+                                                            {
+                                                                "text": "\n",
+                                                                "type": "text"
+                                                            },
+                                                            {
+                                                                "text": "What is the event venue?",
+                                                                "type": "text",
+                                                                "style": {
+                                                                    "bold": true
+                                                                }
+                                                            },
+                                                            {
+                                                                "text": "\n",
+                                                                "type": "text"
+                                                            },
+                                                            {
+                                                                "id": "{{steps.5dca8590-89b7-4293-80de-d009251e4d64.fields.15d46c05-efc0-4986-83df-59c19af54bbb}}",
+                                                                "type": "workflowtoken",
+                                                                "data_type": "string"
+                                                            },
+                                                            {
+                                                                "text": "\n",
+                                                                "type": "text"
+                                                            },
+                                                            {
+                                                                "text": "Describe your event requirements in detail.",
+                                                                "type": "text",
+                                                                "style": {
+                                                                    "bold": true
+                                                                }
+                                                            },
+                                                            {
+                                                                "text": "\n",
+                                                                "type": "text"
+                                                            },
+                                                            {
+                                                                "id": "{{steps.5dca8590-89b7-4293-80de-d009251e4d64.fields.b31a1c9d-777d-420a-b033-6e80fc1bf50c}}",
+                                                                "type": "workflowtoken",
+                                                                "data_type": "string"
+                                                            },
+                                                            {
+                                                                "text": "\n",
+                                                                "type": "text"
+                                                            },
+                                                            {
+                                                                "text": "What is the expected number of participants?",
+                                                                "type": "text",
+                                                                "style": {
+                                                                    "bold": true
+                                                                }
+                                                            },
+                                                            {
+                                                                "text": "\n",
+                                                                "type": "text"
+                                                            },
+                                                            {
+                                                                "id": "{{steps.5dca8590-89b7-4293-80de-d009251e4d64.fields.363e6422-0458-4059-8a26-3c1a9e4a5963}}",
+                                                                "type": "workflowtoken",
+                                                                "data_type": "string"
+                                                            },
+                                                            {
+                                                                "text": "\n\n",
+                                                                "type": "text"
+                                                            },
+                                                            {
+                                                                "text": "Action Required:",
+                                                                "type": "text",
+                                                                "style": {
+                                                                    "bold": true
+                                                                }
+                                                            },
+                                                            {
+                                                                "text": " Kindly review the submitted details and coordinate with the concerned team.\n\nThank you,\nEvent Support Team",
+                                                                "type": "text"
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    },
+                                    "channel_id": {
+                                        "hidden": false,
+                                        "locked": false,
+                                        "value": "C0CRGUXTX0X"
+                                    }
+                                }
+                            },
+                            {
+                                "id": "a5733bfb-a979-448c-8d22-a4fe1f75a9e9",
+                                "function_id": "Fn010M",
+                                "inputs": {
+                                    "message": {
+                                        "hidden": false,
+                                        "locked": false,
+                                        "value": [
+                                            {
+                                                "type": "rich_text",
+                                                "elements": [
+                                                    {
+                                                        "type": "rich_text_section",
+                                                        "elements": [
+                                                            {
+                                                                "text": "Your Event Support request has been submitted successfully! 🎉\n\nOur Event Support Team will review your requirements and contact you soon.\n\nThank you for using Student Support Services!",
+                                                                "type": "text"
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    },
+                                    "user_id": {
+                                        "hidden": false,
+                                        "locked": false,
+                                        "value": "{{inputs.Ft0CRS4G707M__user_id}}"
+                                    }
+                                }
+                            }
+                        ]
+                    },
+                    {
+                        "id": "5b674537-b4f4-41fd-8679-e92ad6ec4e0c",
+                        "function_id": "Fn0202",
+                        "inputs": {},
+                        "type": "case",
+                        "expression": {
+                            "version": 1,
+                            "root": {
+                                "statement": {
+                                    "target": "{{steps.1878841a-6961-4f57-b240-f41e11eabf6c.62c3acaf-c63c-43d6-9498-72f2b9745be1}}"
+                                }
+                            }
+                        },
+                        "display_config": {
+                            "color": "gray"
+                        },
+                        "steps": [
+                            {
+                                "id": "386d2615-a8a8-4f56-92a4-0bd6e44d8e33",
+                                "function_id": "Fn0102",
+                                "inputs": {
+                                    "message": {
+                                        "hidden": false,
+                                        "locked": false,
+                                        "value": [
+                                            {
+                                                "type": "rich_text",
+                                                "elements": [
+                                                    {
+                                                        "type": "rich_text_section",
+                                                        "elements": [
+                                                            {
+                                                                "text": "You have selected Academic Support.\n\nPlease click the button below to submit your academic assistance requirements.\n\nOur Academic Support Team will review your request and provide the necessary guidance.\n\nThank you!",
+                                                                "type": "text"
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    },
+                                    "channel_id": {
+                                        "hidden": false,
+                                        "locked": false,
+                                        "value": "C0CRSA60719"
+                                    },
+                                    "interactive_blocks": {
+                                        "hidden": false,
+                                        "locked": false,
+                                        "value": [
+                                            {
+                                                "type": "actions",
+                                                "elements": [
+                                                    {
+                                                        "text": {
+                                                            "text": "Continue",
+                                                            "type": "plain_text",
+                                                            "emoji": true
+                                                        },
+                                                        "type": "button",
+                                                        "style": "primary",
+                                                        "value": "button",
+                                                        "action_id": "d14d5689-af76-443c-b5e7-e0c27909422c"
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    },
+                                    "interactivity_configuration": {
+                                        "hidden": false,
+                                        "locked": false,
+                                        "value": {
+                                            "actions": {
+                                                "d14d5689-af76-443c-b5e7-e0c27909422c": {
+                                                    "is_button_multi_click": true,
+                                                    "is_mutually_exclusive": false
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            },
+                            {
+                                "id": "4c01a488-8487-4bfe-8c4e-a27bd0c066e5",
+                                "function_id": "Fn010N",
+                                "inputs": {
+                                    "title": {
+                                        "hidden": false,
+                                        "locked": false,
+                                        "value": "Academic Support Details"
+                                    },
+                                    "fields": {
+                                        "hidden": false,
+                                        "locked": false,
+                                        "value": {
+                                            "elements": [
+                                                {
+                                                    "name": "52864661-86f9-462e-8fbf-3c4f3ba78d3e",
+                                                    "type": "string",
+                                                    "title": "What is your course or subject name?",
+                                                    "description": "",
+                                                    "is_required": true
+                                                },
+                                                {
+                                                    "name": "d0356740-a0ab-4f36-818c-9c916c5632ee",
+                                                    "type": "array",
+                                                    "items": {
+                                                        "enum": [
+                                                            ":book: Subject clarification",
+                                                            ":memo: Assignment assistance",
+                                                            ":abacus: Exam preparation",
+                                                            ":books: Study materials",
+                                                            ":male-teacher: Faculty guidance",
+                                                            "Other"
+                                                        ],
+                                                        "type": "string",
+                                                        "choices": [
+                                                            {
+                                                                "id": "f1cfb330-bcfb-404a-ad5d-9a192dc57501",
+                                                                "title": ":book: Subject clarification",
+                                                                "value": ":book: Subject clarification"
+                                                            },
+                                                            {
+                                                                "id": "c8ffcfad-fe27-43be-b549-366a96e47a8d",
+                                                                "title": ":memo: Assignment assistance",
+                                                                "value": ":memo: Assignment assistance"
+                                                            },
+                                                            {
+                                                                "id": "634e28dd-067f-4816-851c-8fc469462860",
+                                                                "title": ":abacus: Exam preparation",
+                                                                "value": ":abacus: Exam preparation"
+                                                            },
+                                                            {
+                                                                "id": "a5c76df2-8056-4a1c-913a-7f50cad0c0f8",
+                                                                "title": ":books: Study materials",
+                                                                "value": ":books: Study materials"
+                                                            },
+                                                            {
+                                                                "id": "4ba14e6d-04b0-4c24-b831-256eb99c079f",
+                                                                "title": ":male-teacher: Faculty guidance",
+                                                                "value": ":male-teacher: Faculty guidance"
+                                                            },
+                                                            {
+                                                                "id": "4edbdf79-cc5a-4289-9286-445b10bb4e12",
+                                                                "title": "Other",
+                                                                "value": "Other"
+                                                            }
+                                                        ]
+                                                    },
+                                                    "title": "What type of academic assistance do you need?",
+                                                    "maxItems": 6,
+                                                    "description": "",
+                                                    "is_required": true
+                                                },
+                                                {
+                                                    "enum": [
+                                                        [
+                                                            {
+                                                                "type": "rich_text",
+                                                                "elements": [
+                                                                    {
+                                                                        "type": "rich_text_section",
+                                                                        "elements": [
+                                                                            {
+                                                                                "text": "Semester 1",
+                                                                                "type": "text"
+                                                                            }
+                                                                        ]
+                                                                    }
+                                                                ]
+                                                            }
+                                                        ],
+                                                        [
+                                                            {
+                                                                "type": "rich_text",
+                                                                "elements": [
+                                                                    {
+                                                                        "type": "rich_text_section",
+                                                                        "elements": [
+                                                                            {
+                                                                                "text": "Semester 2",
+                                                                                "type": "text"
+                                                                            }
+                                                                        ]
+                                                                    }
+                                                                ]
+                                                            }
+                                                        ],
+                                                        [
+                                                            {
+                                                                "type": "rich_text",
+                                                                "elements": [
+                                                                    {
+                                                                        "type": "rich_text_section",
+                                                                        "elements": [
+                                                                            {
+                                                                                "text": "Semester 3",
+                                                                                "type": "text"
+                                                                            }
+                                                                        ]
+                                                                    }
+                                                                ]
+                                                            }
+                                                        ],
+                                                        [
+                                                            {
+                                                                "type": "rich_text",
+                                                                "elements": [
+                                                                    {
+                                                                        "type": "rich_text_section",
+                                                                        "elements": [
+                                                                            {
+                                                                                "text": "Semester 4",
+                                                                                "type": "text"
+                                                                            }
+                                                                        ]
+                                                                    }
+                                                                ]
+                                                            }
+                                                        ],
+                                                        [
+                                                            {
+                                                                "type": "rich_text",
+                                                                "elements": [
+                                                                    {
+                                                                        "type": "rich_text_section",
+                                                                        "elements": [
+                                                                            {
+                                                                                "text": "Semester 5",
+                                                                                "type": "text"
+                                                                            }
+                                                                        ]
+                                                                    }
+                                                                ]
+                                                            }
+                                                        ],
+                                                        [
+                                                            {
+                                                                "type": "rich_text",
+                                                                "elements": [
+                                                                    {
+                                                                        "type": "rich_text_section",
+                                                                        "elements": [
+                                                                            {
+                                                                                "text": "Semester 6",
+                                                                                "type": "text"
+                                                                            }
+                                                                        ]
+                                                                    }
+                                                                ]
+                                                            }
+                                                        ],
+                                                        [
+                                                            {
+                                                                "type": "rich_text",
+                                                                "elements": [
+                                                                    {
+                                                                        "type": "rich_text_section",
+                                                                        "elements": [
+                                                                            {
+                                                                                "text": "Semester 7",
+                                                                                "type": "text"
+                                                                            }
+                                                                        ]
+                                                                    }
+                                                                ]
+                                                            }
+                                                        ],
+                                                        [
+                                                            {
+                                                                "type": "rich_text",
+                                                                "elements": [
+                                                                    {
+                                                                        "type": "rich_text_section",
+                                                                        "elements": [
+                                                                            {
+                                                                                "text": "Semester 8",
+                                                                                "type": "text"
+                                                                            }
+                                                                        ]
+                                                                    }
+                                                                ]
+                                                            }
+                                                        ]
+                                                    ],
+                                                    "name": "a5ff478f-8c13-418c-8e38-5183c9a10d1d",
+                                                    "type": "slack#/types/limited_rich_text",
+                                                    "title": "Which semester are you currently studying in?",
+                                                    "choices": [
+                                                        {
+                                                            "id": "7605b151-6a6e-43d5-a8c1-a489e86db6ee",
+                                                            "title": "Semester 1",
+                                                            "value": [
+                                                                {
+                                                                    "type": "rich_text",
+                                                                    "elements": [
+                                                                        {
+                                                                            "type": "rich_text_section",
+                                                                            "elements": [
+                                                                                {
+                                                                                    "text": "Semester 1",
+                                                                                    "type": "text"
+                                                                                }
+                                                                            ]
+                                                                        }
+                                                                    ]
+                                                                }
+                                                            ],
+                                                            "description": "Semester 1"
+                                                        },
+                                                        {
+                                                            "id": "ab548a3d-529b-4bfb-8a38-9386f71d580b",
+                                                            "title": "Semester 2",
+                                                            "value": [
+                                                                {
+                                                                    "type": "rich_text",
+                                                                    "elements": [
+                                                                        {
+                                                                            "type": "rich_text_section",
+                                                                            "elements": [
+                                                                                {
+                                                                                    "text": "Semester 2",
+                                                                                    "type": "text"
+                                                                                }
+                                                                            ]
+                                                                        }
+                                                                    ]
+                                                                }
+                                                            ],
+                                                            "description": "Semester 2"
+                                                        },
+                                                        {
+                                                            "id": "8c4e7000-e83b-4f0f-ad7e-17b3b763c1fa",
+                                                            "title": "Semester 3",
+                                                            "value": [
+                                                                {
+                                                                    "type": "rich_text",
+                                                                    "elements": [
+                                                                        {
+                                                                            "type": "rich_text_section",
+                                                                            "elements": [
+                                                                                {
+                                                                                    "text": "Semester 3",
+                                                                                    "type": "text"
+                                                                                }
+                                                                            ]
+                                                                        }
+                                                                    ]
+                                                                }
+                                                            ],
+                                                            "description": "Semester 3"
+                                                        },
+                                                        {
+                                                            "id": "b192ca9f-bae5-42e8-bcbb-ff1075a1436a",
+                                                            "title": "Semester 4",
+                                                            "value": [
+                                                                {
+                                                                    "type": "rich_text",
+                                                                    "elements": [
+                                                                        {
+                                                                            "type": "rich_text_section",
+                                                                            "elements": [
+                                                                                {
+                                                                                    "text": "Semester 4",
+                                                                                    "type": "text"
+                                                                                }
+                                                                            ]
+                                                                        }
+                                                                    ]
+                                                                }
+                                                            ],
+                                                            "description": "Semester 4"
+                                                        },
+                                                        {
+                                                            "id": "fee43be8-0126-454b-95b1-9664f8d32587",
+                                                            "title": "Semester 5",
+                                                            "value": [
+                                                                {
+                                                                    "type": "rich_text",
+                                                                    "elements": [
+                                                                        {
+                                                                            "type": "rich_text_section",
+                                                                            "elements": [
+                                                                                {
+                                                                                    "text": "Semester 5",
+                                                                                    "type": "text"
+                                                                                }
+                                                                            ]
+                                                                        }
+                                                                    ]
+                                                                }
+                                                            ],
+                                                            "description": "Semester 5"
+                                                        },
+                                                        {
+                                                            "id": "d7312b29-c8a7-433f-a28b-d95f7e6667ce",
+                                                            "title": "Semester 6",
+                                                            "value": [
+                                                                {
+                                                                    "type": "rich_text",
+                                                                    "elements": [
+                                                                        {
+                                                                            "type": "rich_text_section",
+                                                                            "elements": [
+                                                                                {
+                                                                                    "text": "Semester 6",
+                                                                                    "type": "text"
+                                                                                }
+                                                                            ]
+                                                                        }
+                                                                    ]
+                                                                }
+                                                            ],
+                                                            "description": "Semester 6"
+                                                        },
+                                                        {
+                                                            "id": "569c7a64-bb87-4745-95c5-04beaa338239",
+                                                            "title": "Semester 7",
+                                                            "value": [
+                                                                {
+                                                                    "type": "rich_text",
+                                                                    "elements": [
+                                                                        {
+                                                                            "type": "rich_text_section",
+                                                                            "elements": [
+                                                                                {
+                                                                                    "text": "Semester 7",
+                                                                                    "type": "text"
+                                                                                }
+                                                                            ]
+                                                                        }
+                                                                    ]
+                                                                }
+                                                            ],
+                                                            "description": "Semester 7"
+                                                        },
+                                                        {
+                                                            "id": "63d371c7-57f9-41d8-920d-ff614f781ee7",
+                                                            "title": "Semester 8",
+                                                            "value": [
+                                                                {
+                                                                    "type": "rich_text",
+                                                                    "elements": [
+                                                                        {
+                                                                            "type": "rich_text_section",
+                                                                            "elements": [
+                                                                                {
+                                                                                    "text": "Semester 8",
+                                                                                    "type": "text"
+                                                                                }
+                                                                            ]
+                                                                        }
+                                                                    ]
+                                                                }
+                                                            ],
+                                                            "description": "Semester 8"
+                                                        }
+                                                    ],
+                                                    "default": "",
+                                                    "description": "",
+                                                    "is_required": true
+                                                },
+                                                {
+                                                    "long": true,
+                                                    "name": "b651c939-4c97-46e6-8361-813dc670a865",
+                                                    "type": "string",
+                                                    "title": "Describe your academic issue in detail.",
+                                                    "description": "",
+                                                    "is_required": true
+                                                },
+                                                {
+                                                    "enum": [
+                                                        [
+                                                            {
+                                                                "type": "rich_text",
+                                                                "elements": [
+                                                                    {
+                                                                        "type": "rich_text_section",
+                                                                        "elements": [
+                                                                            {
+                                                                                "name": "red_circle",
+                                                                                "type": "emoji",
+                                                                                "unicode": "1f534"
+                                                                            },
+                                                                            {
+                                                                                "text": " Urgent – Within 24 hours",
+                                                                                "type": "text"
+                                                                            }
+                                                                        ]
+                                                                    }
+                                                                ]
+                                                            }
+                                                        ],
+                                                        [
+                                                            {
+                                                                "type": "rich_text",
+                                                                "elements": [
+                                                                    {
+                                                                        "type": "rich_text_section",
+                                                                        "elements": [
+                                                                            {
+                                                                                "name": "large_orange_circle",
+                                                                                "type": "emoji",
+                                                                                "unicode": "1f7e0"
+                                                                            },
+                                                                            {
+                                                                                "text": " Within 2–3 days",
+                                                                                "type": "text"
+                                                                            }
+                                                                        ]
+                                                                    }
+                                                                ]
+                                                            }
+                                                        ],
+                                                        [
+                                                            {
+                                                                "type": "rich_text",
+                                                                "elements": [
+                                                                    {
+                                                                        "type": "rich_text_section",
+                                                                        "elements": [
+                                                                            {
+                                                                                "name": "large_green_circle",
+                                                                                "type": "emoji",
+                                                                                "unicode": "1f7e2"
+                                                                            },
+                                                                            {
+                                                                                "text": " Within a week",
+                                                                                "type": "text"
+                                                                            }
+                                                                        ]
+                                                                    }
+                                                                ]
+                                                            }
+                                                        ],
+                                                        [
+                                                            {
+                                                                "type": "rich_text",
+                                                                "elements": [
+                                                                    {
+                                                                        "type": "rich_text_section",
+                                                                        "elements": [
+                                                                            {
+                                                                                "text": "No specific deadline",
+                                                                                "type": "text"
+                                                                            }
+                                                                        ]
+                                                                    }
+                                                                ]
+                                                            }
+                                                        ]
+                                                    ],
+                                                    "name": "857a9028-44de-4461-813f-22dc1d98a781",
+                                                    "type": "slack#/types/limited_rich_text",
+                                                    "title": "When do you need academic assistance?",
+                                                    "choices": [
+                                                        {
+                                                            "id": "efe3a033-a94f-4cd7-9da6-10f609ace472",
+                                                            "title": ":red_circle: Urgent – Within 24 hours",
+                                                            "value": [
+                                                                {
+                                                                    "type": "rich_text",
+                                                                    "elements": [
+                                                                        {
+                                                                            "type": "rich_text_section",
+                                                                            "elements": [
+                                                                                {
+                                                                                    "name": "red_circle",
+                                                                                    "type": "emoji",
+                                                                                    "unicode": "1f534"
+                                                                                },
+                                                                                {
+                                                                                    "text": " Urgent – Within 24 hours",
+                                                                                    "type": "text"
+                                                                                }
+                                                                            ]
+                                                                        }
+                                                                    ]
+                                                                }
+                                                            ],
+                                                            "description": ":red_circle: Urgent – Within 24 hours"
+                                                        },
+                                                        {
+                                                            "id": "f4aa61d3-bb57-41be-a244-a4d04d72ef4d",
+                                                            "title": ":large_orange_circle: Within 2–3 days",
+                                                            "value": [
+                                                                {
+                                                                    "type": "rich_text",
+                                                                    "elements": [
+                                                                        {
+                                                                            "type": "rich_text_section",
+                                                                            "elements": [
+                                                                                {
+                                                                                    "name": "large_orange_circle",
+                                                                                    "type": "emoji",
+                                                                                    "unicode": "1f7e0"
+                                                                                },
+                                                                                {
+                                                                                    "text": " Within 2–3 days",
+                                                                                    "type": "text"
+                                                                                }
+                                                                            ]
+                                                                        }
+                                                                    ]
+                                                                }
+                                                            ],
+                                                            "description": ":large_orange_circle: Within 2–3 days"
+                                                        },
+                                                        {
+                                                            "id": "ec4c58ed-ecb3-47da-b6ff-4fdbc85c82bd",
+                                                            "title": ":large_green_circle: Within a week",
+                                                            "value": [
+                                                                {
+                                                                    "type": "rich_text",
+                                                                    "elements": [
+                                                                        {
+                                                                            "type": "rich_text_section",
+                                                                            "elements": [
+                                                                                {
+                                                                                    "name": "large_green_circle",
+                                                                                    "type": "emoji",
+                                                                                    "unicode": "1f7e2"
+                                                                                },
+                                                                                {
+                                                                                    "text": " Within a week",
+                                                                                    "type": "text"
+                                                                                }
+                                                                            ]
+                                                                        }
+                                                                    ]
+                                                                }
+                                                            ],
+                                                            "description": ":large_green_circle: Within a week"
+                                                        },
+                                                        {
+                                                            "id": "34cbe1c7-e3d6-4419-89e3-85525e83ada3",
+                                                            "title": "No specific deadline",
+                                                            "value": [
+                                                                {
+                                                                    "type": "rich_text",
+                                                                    "elements": [
+                                                                        {
+                                                                            "type": "rich_text_section",
+                                                                            "elements": [
+                                                                                {
+                                                                                    "text": "No specific deadline",
+                                                                                    "type": "text"
+                                                                                }
+                                                                            ]
+                                                                        }
+                                                                    ]
+                                                                }
+                                                            ],
+                                                            "description": "No specific deadline"
+                                                        }
+                                                    ],
+                                                    "default": "",
+                                                    "description": "",
+                                                    "is_required": true
+                                                }
+                                            ],
+                                            "required": [
+                                                "52864661-86f9-462e-8fbf-3c4f3ba78d3e",
+                                                "d0356740-a0ab-4f36-818c-9c916c5632ee",
+                                                "a5ff478f-8c13-418c-8e38-5183c9a10d1d",
+                                                "b651c939-4c97-46e6-8361-813dc670a865",
+                                                "857a9028-44de-4461-813f-22dc1d98a781"
+                                            ]
+                                        }
+                                    },
+                                    "interactivity": {
+                                        "hidden": false,
+                                        "locked": false,
+                                        "value": "{{steps.386d2615-a8a8-4f56-92a4-0bd6e44d8e33.interactivity}}"
+                                    }
+                                }
+                            },
+                            {
+                                "id": "146521f6-d817-4eea-afce-4090cc73592d",
+                                "function_id": "Fn0102",
+                                "inputs": {
+                                    "message": {
+                                        "hidden": false,
+                                        "locked": false,
+                                        "value": [
+                                            {
+                                                "type": "rich_text",
+                                                "elements": [
+                                                    {
+                                                        "type": "rich_text_section",
+                                                        "elements": [
+                                                            {
+                                                                "text": "📚 ",
+                                                                "type": "text"
+                                                            },
+                                                            {
+                                                                "text": "New Academic Support Request Received!",
+                                                                "type": "text",
+                                                                "style": {
+                                                                    "bold": true
+                                                                }
+                                                            },
+                                                            {
+                                                                "text": "\n\nA student has submitted a new academic support request through the Student Support Request workflow.\n\n",
+                                                                "type": "text"
+                                                            },
+                                                            {
+                                                                "text": "Academic Support Request Details:",
+                                                                "type": "text",
+                                                                "style": {
+                                                                    "bold": true
+                                                                }
+                                                            },
+                                                            {
+                                                                "text": "\n\n",
+                                                                "type": "text"
+                                                            },
+                                                            {
+                                                                "text": "What is your course or subject name?",
+                                                                "type": "text",
+                                                                "style": {
+                                                                    "bold": true
+                                                                }
+                                                            },
+                                                            {
+                                                                "text": "\n",
+                                                                "type": "text"
+                                                            },
+                                                            {
+                                                                "id": "{{steps.4c01a488-8487-4bfe-8c4e-a27bd0c066e5.fields.52864661-86f9-462e-8fbf-3c4f3ba78d3e}}",
+                                                                "type": "workflowtoken",
+                                                                "data_type": "string"
+                                                            },
+                                                            {
+                                                                "text": "\n",
+                                                                "type": "text"
+                                                            },
+                                                            {
+                                                                "text": "What type of academic assistance do you need?",
+                                                                "type": "text",
+                                                                "style": {
+                                                                    "bold": true
+                                                                }
+                                                            },
+                                                            {
+                                                                "text": "\n",
+                                                                "type": "text"
+                                                            },
+                                                            {
+                                                                "id": "{{steps.4c01a488-8487-4bfe-8c4e-a27bd0c066e5.fields.d0356740-a0ab-4f36-818c-9c916c5632ee}}",
+                                                                "type": "workflowtoken",
+                                                                "data_type": "array"
+                                                            },
+                                                            {
+                                                                "text": "\n",
+                                                                "type": "text"
+                                                            },
+                                                            {
+                                                                "text": "Which semester are you currently studying in?",
+                                                                "type": "text",
+                                                                "style": {
+                                                                    "bold": true
+                                                                }
+                                                            },
+                                                            {
+                                                                "text": "\n",
+                                                                "type": "text"
+                                                            },
+                                                            {
+                                                                "id": "{{steps.4c01a488-8487-4bfe-8c4e-a27bd0c066e5.fields.a5ff478f-8c13-418c-8e38-5183c9a10d1d}}",
+                                                                "type": "workflowtoken",
+                                                                "data_type": "slack#/types/limited_rich_text"
+                                                            },
+                                                            {
+                                                                "text": "\n",
+                                                                "type": "text"
+                                                            },
+                                                            {
+                                                                "text": "Describe your academic issue in detail.",
+                                                                "type": "text",
+                                                                "style": {
+                                                                    "bold": true
+                                                                }
+                                                            },
+                                                            {
+                                                                "text": "\n",
+                                                                "type": "text"
+                                                            },
+                                                            {
+                                                                "id": "{{steps.4c01a488-8487-4bfe-8c4e-a27bd0c066e5.fields.b651c939-4c97-46e6-8361-813dc670a865}}",
+                                                                "type": "workflowtoken",
+                                                                "data_type": "string"
+                                                            },
+                                                            {
+                                                                "text": "\n",
+                                                                "type": "text"
+                                                            },
+                                                            {
+                                                                "text": "When do you need academic assistance?",
+                                                                "type": "text",
+                                                                "style": {
+                                                                    "bold": true
+                                                                }
+                                                            },
+                                                            {
+                                                                "text": "\n",
+                                                                "type": "text"
+                                                            },
+                                                            {
+                                                                "id": "{{steps.4c01a488-8487-4bfe-8c4e-a27bd0c066e5.fields.857a9028-44de-4461-813f-22dc1d98a781}}",
+                                                                "type": "workflowtoken",
+                                                                "data_type": "slack#/types/limited_rich_text"
+                                                            },
+                                                            {
+                                                                "text": "\n\n",
+                                                                "type": "text"
+                                                            },
+                                                            {
+                                                                "text": "Action Required:",
+                                                                "type": "text",
+                                                                "style": {
+                                                                    "bold": true
+                                                                }
+                                                            },
+                                                            {
+                                                                "text": " Kindly review the submitted details and coordinate with the concerned academic support team.\n\nThank you,\nAcademic Support Team",
+                                                                "type": "text"
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    },
+                                    "channel_id": {
+                                        "hidden": false,
+                                        "locked": false,
+                                        "value": "C0CRSA60719"
+                                    }
+                                }
+                            },
+                            {
+                                "id": "a25f5a37-0a43-405a-93a3-c76ca4983333",
+                                "function_id": "Fn010M",
+                                "inputs": {
+                                    "message": {
+                                        "hidden": false,
+                                        "locked": false,
+                                        "value": [
+                                            {
+                                                "type": "rich_text",
+                                                "elements": [
+                                                    {
+                                                        "type": "rich_text_section",
+                                                        "elements": [
+                                                            {
+                                                                "text": "📚 ",
+                                                                "type": "text"
+                                                            },
+                                                            {
+                                                                "text": "Your Academic Support Request has been submitted successfully!",
+                                                                "type": "text",
+                                                                "style": {
+                                                                    "italic": true
+                                                                }
+                                                            },
+                                                            {
+                                                                "text": "\n\nOur Academic Support Team will review your academic requirements and contact you soon.\n\nThank you for using Student Support Services!",
+                                                                "type": "text"
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    },
+                                    "user_id": {
+                                        "hidden": false,
+                                        "locked": false,
+                                        "value": "{{inputs.Ft0CRS4G707M__user_id}}"
+                                    }
+                                }
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "triggers": [
+        {
+            "name": "Student Support Request System",
+            "type": "shortcut",
+            "inputs": {
+                "Ft0CRS4G707M__user_id": {
+                    "value": "{{data.user_id}}",
+                    "locked": false,
+                    "hidden": false
+                },
+                "Ft0CRS4G707M__interactivity": {
+                    "value": "{{data.interactivity}}",
+                    "locked": false,
+                    "hidden": false
+                }
+            },
+            "shortcut": {
+                "schema": {}
+            }
+        }
+    ]
+}
